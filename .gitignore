@@ -1,0 +1,7 @@
+
+
+hotspot_dataset_yolo/
+hotspot_raw_samples/
+pseudo_labels/
+training_artifacts/
+.ipynb_checkpoints/
